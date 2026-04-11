@@ -1,3 +1,3 @@
-module github.com/wxk6b1203/gowebdav
+module github.com/studio-b12/gowebdav
 
 go 1.25
